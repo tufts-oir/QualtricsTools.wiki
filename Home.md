@@ -89,6 +89,6 @@ documentation.
   - [The Shiny App's Code](https://github.com/emma-morgan/QualtricsTools/wiki/The-Shiny-Web-Application#understanding-the-code)
 
 ## Frequently Asked Questions 
-Check out our [FAQ](https://github.com/emma-morgan/QualtricsTools/wiki/Frequently-Asked-Questions) for more help.
+Check out our [FAQ](https://github.com/emma-morgan/QualtricsTools/wiki/Frequently-Asked-Questions) for more help. It's great!
 
 
